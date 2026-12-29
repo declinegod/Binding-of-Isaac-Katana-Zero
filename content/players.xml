@@ -1,0 +1,11 @@
+<players root="gfx/characters/costumes/"
+         portraitroot="gfx/ui/stage/"
+         nameimageroot="gfx/ui/boss/">
+    <player name="Zero"
+            skin="character_001_isaac.png"
+            hp="6"
+            skinColor="-1"
+            nameimage="playername_01_isaac.png"
+            portrait="playerportrait_01_isaac.png"
+            canShoot="false" />
+</players>
